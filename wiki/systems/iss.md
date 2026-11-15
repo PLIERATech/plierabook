@@ -1,11 +1,35 @@
 ---
 cover: ../../.gitbook/assets/Group 1123456967.png
 coverY: 0
+layout:
+  width: default
+  cover:
+    visible: true
+    size: full
+    mask: none
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
 ---
 
 # ☄️ Имперская служба безопасности Плиера (ИСБ)
 
-<figure><img src="../../.gitbook/assets/Group 1123456969 (1).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Group 1123456969.png" alt="" width="375"><figcaption></figcaption></figure>
 
 **Имперская служба безопасности (ИСБ)** — ключевой орган Империи Плиера, который объединяет функции разведки, вооружённых сил, флота, полиции и идеологического контроля. Основная задача ИСБ — обеспечение безопасности государства, поддержание порядка и защита интересов Империи на всех уровнях.
 

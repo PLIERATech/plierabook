@@ -3,6 +3,30 @@ cover:
   light: ../../.gitbook/assets/Group 1123457259.png
   dark: ../../.gitbook/assets/Group 1123457258.png
 coverY: 0
+layout:
+  width: default
+  cover:
+    visible: true
+    size: full
+    mask: none
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
 ---
 
 # ⚖️ Законодательство Империи Плиера
